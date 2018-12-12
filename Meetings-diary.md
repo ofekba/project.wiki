@@ -1,0 +1,36 @@
+# Meetings diary
+Documentation of project progress and meetings.
+
+## #1 - 8.10.18 
+First meeting- project description, workspace and relevant Chemical terms. Theoretical information on the project (The molecule to be simulated and the connection to ReaxFF force fields).
+#### TODO:
+1. Download Lammps (the workspace) on windows and run a simple simulation. download a GUI (Ovito)
+2. Reading the article which the project is based on.
+
+## #2 - 31.10.18 
+Running 4 simulations on Lammps, using Ovito GUI for the dump files.
+#### TODO:
+1. Study the syntax of Lammps input file.
+2. Run the 4 relevant simulations. 
+
+## #3 - 11.11.18 
+Understanding the four running files that are required for simulation- the chemical processes occurred and the desired results.
+#### TODO:
+1. Install Linux on my computer as OS
+2. Try to write my own fix class & run the code.
+
+## #4 - 26.11.18
+Planning the algorithm that using the bond list to check for a chemical bonds between N,O,H,C atoms
+#### TODO:
+1. Get to know Lammps source code,the classes hierarchy, and the code of the classes of bond/neigh lists
+2. Extracting information from the bond file generated in the NVT run to build a list of bonds between atoms.
+
+## #5 - 2.12.18
+We went over the theoretical algorithm in the article and the supplementary Information on the ReaxFF Force Field (in the appendix to the article)
+#### TODO:
+1. Write a code that checks if there are the 4 excepted chemical bond between 4 atoms (N, O, H, C) in the neigh list
+2. Build (compilation) Lammps with my additional code and run the NVT input code.
+
+
+
+
