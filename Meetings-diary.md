@@ -31,6 +31,13 @@ We went over the theoretical algorithm in the article and the supplementary Info
 1. Write a code that checks if there are the 4 excepted chemical bond between 4 atoms (N, O, H, C) in the neigh list
 2. Build (compilation) Lammps with my additional code and run the NVT input code.
 
+## #6 - 16.12.18
+working on the project proposal, choosing the correct force parameters from the article used to compute the potential
+
+#### TODO:
+1. Finish writing and submit the project proposal.
+2. Try to change the position of the atoms on the restart file to create the triger event to add the potential
+3. Continue writing the code and find lammps function that add the wanted potential with the force parameters from the article OR write a function that do it.
 
 
 
