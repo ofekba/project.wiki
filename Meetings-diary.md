@@ -39,5 +39,13 @@ working on the project proposal, choosing the correct force parameters from the 
 2. Try to change the position of the atoms on the restart file to create the triger event to add the potential
 3. Continue writing the code and find lammps function that add the wanted potential with the force parameters from the article OR write a function that do it.
 
+## #7 - 23.12.18
+start planning the potential code, using pair_style template. base on pair_lj_cut.cpp, pair_lj_cut.h.
+
+
+#### TODO:
+1. fixing the code of fix_reaxc_ofek.cpp, figure out what "guest atoms" is and their effect on the number of iterations.
+2. writing pait_style code for the potential we use.
+
 
 
