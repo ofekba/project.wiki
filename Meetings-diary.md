@@ -42,10 +42,19 @@ working on the project proposal, choosing the correct force parameters from the 
 ## #7 - 23.12.18
 start planning the potential code, using pair_style template. base on pair_lj_cut.cpp, pair_lj_cut.h.
 
-
 #### TODO:
 1. fixing the code of fix_reaxc_ofek.cpp, figure out what "guest atoms" is and their effect on the number of iterations.
 2. writing pait_style code for the potential we use.
+
+
+## #7 - 23.12.18
+went over the potential code and the potential equations, plan how to apply the potential on the 4 atoms. 
+
+#### TODO:
+1. finish and compile the potential code. run it on the NVT run
+2. check the added forces that the potential calculate.
+2. write a code in the "fix_reaxc_ofek.cpp" that sending a list of groups of 4 atoms that meets the predefined conditions to the potential, and apply the potential on them.
+3. write an input file to test it with simple case of 4 atoms that meets the predefined conditions, apply the potential on them and check the results.
 
 
 
