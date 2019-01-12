@@ -47,7 +47,7 @@ start planning the potential code, using pair_style template. base on pair_lj_cu
 2. writing pait_style code for the potential we use.
 
 
-## #7 - 23.12.18
+## #8 - 30.12.18
 went over the potential code and the potential equations, plan how to apply the potential on the 4 atoms. 
 
 #### TODO:
@@ -55,6 +55,14 @@ went over the potential code and the potential equations, plan how to apply the 
 2. check the added forces that the potential calculate.
 2. write a code in the "fix_reaxc_ofek.cpp" that sending a list of groups of 4 atoms that meets the predefined conditions to the potential, and apply the potential on them.
 3. write an input file to test it with simple case of 4 atoms that meets the predefined conditions, apply the potential on them and check the results.
+
+## #9 - 6.1.19
+sending mail to lammps figure out what is the best option to add the potential.
+
+#### TODO:
+1. add the potential to the right pait_reax.cpp code with flag that counts num of timesteps until 10,000 and reset every time we re-add the potential.
+2. add the potential code to lammps and compile
+3. run from the fix code the potential code
 
 
 
