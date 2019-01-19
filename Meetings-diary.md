@@ -64,5 +64,13 @@ sending mail to lammps figure out what is the best option to add the potential.
 2. add the potential code to lammps and compile
 3. run from the fix code the potential code
 
+## #9 - 13.1.19
+check the forces calculated, run the simulation dumb files on OVITO to check the results
+
+#### TODO:
+1. check the distance
+2. follow the distances between N-C, O-H, O-C pairs
+3. fix the code to improve the results
+
 
 
