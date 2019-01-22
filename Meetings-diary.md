@@ -64,13 +64,22 @@ sending mail to lammps figure out what is the best option to add the potential.
 2. add the potential code to lammps and compile
 3. run from the fix code the potential code
 
-## #9 - 13.1.19
-check the forces calculated, run the simulation dumb files on OVITO to check the results
+## #10 - 13.1.19
+check the forces calculated, run the simulation dump files on OVITO to check the results
 
 #### TODO:
 1. check the distance
 2. follow the distances between N-C, O-H, O-C pairs
 3. fix the code to improve the results
+
+## #11 - 20.1.19 - meeting with Tamar Raz and Yehuda Hassin
+Run the simulation dump files on OVITO to check the if the reaction happens, check the units corrections. Went over the article and change the F1 force parameters to fix the results. Reduce the number of timesteps that we run the potential to 2000 to avois the escape of H atoms.
+
+#### TODO:
+1. Run the dump files in Ovito with the bonds connections 
+2. follow the distances between N-C, O-H, O-C pairs and the bonds of each atom at the initialize state. write a python code that follows those distances and print a Graph for each pair of atoms in time.
+3. figure out which H atom is escape the box of the simulation and why.
+4. calculate the added energy, check if the law of Conservation of Energy exist in the system.
 
 
 
