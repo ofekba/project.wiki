@@ -81,5 +81,25 @@ Run the simulation dump files on OVITO to check the if the reaction happens, che
 3. figure out which H atom is escape the box of the simulation and why.
 4. calculate the added energy, check if the law of Conservation of Energy exist in the system.
 
+## #12 - 27.1.19 - meeting with Tamar Raz, Naomi Marom and Yehuda Hassin
+Meeting with the material engenerring student and Neomi Marom. We went over the simulation results with the extra potential and the energy calculations correction. 
+then, we planed the next step: running the simulation with 2 bigger moleculs, to find 2 foursets and apply on them the extra potential.
+we also talked about the last step- build a parallel code that can handle with duplication of them to million moleculs and run the simulation on them with low run time.
+
+#### TODO:
+1. Add the calculation of the energy to the thermo file and the system. 
+2. Write a python code that create graph of added Energy as a function of time, and chech this graph and the atom's distances Graph for each F1 values, and sent it to Tmar Raz, Yehuda Hassin and Neomi Marom. then, choose F1 value.
+3. write a python code that convert XYZ file with extra information to .DAT file, and use it to convert the XYZ file that Neomi sent with the 2 big moleculs to .DAT file that lammps use.
+4. apply the extra potantial on the new foursets
+
+## #13 - 3.2.19
+Choose correct F1 values.
+talk about the alpha report.
+plan the next step code- going over specific atoms instead of all the atom's list. to find 2 foursets from 16 option of Suspicious quartets of N-H-C-O atoms. add this code as seperated function to the fix_checkFourset code and validate that the potential code on pair_reax works.
+
+#### TODO:
+1. write a python code that convert XYZ file with extra information to .DAT file, and use it to convert the XYZ file that Neomi sent with the 2 big moleculs to .DAT file that lammps use.
+2. apply the extra potantial on the new foursets
+3. work on the Alpha report.
 
 
