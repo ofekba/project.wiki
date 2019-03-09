@@ -36,7 +36,7 @@ working on the project proposal, choosing the correct force parameters from the 
 
 #### TODO:
 1. Finish writing and submit the project proposal.
-2. Try to change the position of the atoms on the restart file to create the triger event to add the potential
+2. Try to change the position of the atoms on the restart file to create the trigger event to add the potential
 3. Continue writing the code and find lammps function that add the wanted potential with the force parameters from the article OR write a function that do it.
 
 ## #7 - 23.12.18
@@ -44,7 +44,7 @@ start planning the potential code, using pair_style template. base on pair_lj_cu
 
 #### TODO:
 1. fixing the code of fix_reaxc_ofek.cpp, figure out what "guest atoms" is and their effect on the number of iterations.
-2. writing pait_style code for the potential we use.
+2. writing pair_style code for the potential we use.
 
 
 ## #8 - 30.12.18
@@ -60,7 +60,7 @@ went over the potential code and the potential equations, plan how to apply the 
 sending mail to lammps figure out what is the best option to add the potential.
 
 #### TODO:
-1. add the potential to the right pait_reax.cpp code with flag that counts num of timesteps until 10,000 and reset every time we re-add the potential.
+1. add the potential to the right pait_reax.cpp code with flag that counts number of timesteps until 10,000 and reset every time we re-add the potential.
 2. add the potential code to lammps and compile
 3. run from the fix code the potential code
 
@@ -73,7 +73,7 @@ check the forces calculated, run the simulation dump files on OVITO to check the
 3. fix the code to improve the results
 
 ## #11 - 20.1.19 - meeting with Tamar Raz and Yehuda Hassin
-Run the simulation dump files on OVITO to check the if the reaction happens, check the units corrections. Went over the article and change the F1 force parameters to fix the results. Reduce the number of timesteps that we run the potential to 2000 to avois the escape of H atoms.
+Run the simulation dump files on OVITO to check the if the reaction happens, check the units corrections. Went over the article and change the F1 force parameters to fix the results. Reduce the number of timesteps that we run the potential to 2000 to avoid the escape of H atoms.
 
 #### TODO:
 1. Run the dump files in Ovito with the bonds connections 
@@ -82,24 +82,44 @@ Run the simulation dump files on OVITO to check the if the reaction happens, che
 4. calculate the added energy, check if the law of Conservation of Energy exist in the system.
 
 ## #12 - 27.1.19 - meeting with Tamar Raz, Naomi Marom and Yehuda Hassin
-Meeting with the material engenerring student and Neomi Marom. We went over the simulation results with the extra potential and the energy calculations correction. 
-then, we planed the next step: running the simulation with 2 bigger moleculs, to find 2 foursets and apply on them the extra potential.
-we also talked about the last step- build a parallel code that can handle with duplication of them to million moleculs and run the simulation on them with low run time.
+Meeting with the material engineering student and Naomi Marom. We went over the simulation results with the extra potential and the energy calculations correction. 
+then, we planed the next step: running the simulation with 2 bigger molecules, to find 2 foursets and apply on them the extra potential.
+we also talked about the last step- build a parallel code that can handle with duplication of them to million molecules and run the simulation on them with low run time.
 
 #### TODO:
 1. Add the calculation of the energy to the thermo file and the system. 
-2. Write a python code that create graph of added Energy as a function of time, and chech this graph and the atom's distances Graph for each F1 values, and sent it to Tmar Raz, Yehuda Hassin and Neomi Marom. then, choose F1 value.
-3. write a python code that convert XYZ file with extra information to .DAT file, and use it to convert the XYZ file that Neomi sent with the 2 big moleculs to .DAT file that lammps use.
-4. apply the extra potantial on the new foursets
+2. Write a python code that create graph of added Energy as a function of time, and check this graph and the atom's distances Graph for each F1 values, and sent it to Tamar Raz, Yehuda Hassin and Naomi Marom. then, choose F1 value.
+3. write a python code that convert XYZ file with extra information to .DAT file, and use it to convert the XYZ file that Naomi sent with the 2 big molecules to .DAT file that lammps use.
+4. apply the extra potential on the new four-sets
 
 ## #13 - 3.2.19
 Choose correct F1 values.
 talk about the alpha report.
-plan the next step code- going over specific atoms instead of all the atom's list. to find 2 foursets from 16 option of Suspicious quartets of N-H-C-O atoms. add this code as seperated function to the fix_checkFourset code and validate that the potential code on pair_reax works.
+plan the next step code- going over specific atoms instead of all the atom's list. to find 2 four-sets from 16 option of Suspicious quartets of N-H-C-O atoms. add this code as separated function to the fix_checkFourset code and validate that the potential code on pair_reax works.
 
 #### TODO:
-1. write a python code that convert XYZ file with extra information to .DAT file, and use it to convert the XYZ file that Neomi sent with the 2 big moleculs to .DAT file that lammps use.
-2. apply the extra potantial on the new foursets
+1. write a python code that convert XYZ file with extra information to .DAT file, and use it to convert the XYZ file that Naomi sent with the 2 big molecules to .DAT file that lammps use.
+2. apply the extra potential on the new four-sets
 3. work on the Alpha report.
+
+## #14 - 17.2.19
+working on Alpha Report
+
+## #15 - 24.2.19
+Meeting with Tamar Raz & Yehuda Hassin
+going over the new running over the bigger 2 molecules. fix values, fix the flow of the run.
+add 2 new run to make the system more stable.
+
+#### TODO:
+1. fix the code to find 2 foursets with different N atom
+2. fix the python code
+3. de-bug the potential results.
+
+## #16 - 3.3.19
+going over the energy and the distance Graphs. fix the code. check if the reaction happened.
+
+#### TODO:
+1. fix the python code
+2. check the energy calculations
 
 
