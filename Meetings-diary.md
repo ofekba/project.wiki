@@ -122,4 +122,19 @@ going over the energy and the distance Graphs. fix the code. check if the reacti
 1. fix the python code
 2. check the energy calculations
 
+## #17 - 10.3.19 -meeting with Tamar Raz and Yehuda Hassin
+fix all the runs, check if the previous runs gives equilibration. separate the NVT run into 3 different runs. then check it the reaction did happened in a run of 20,000 timesteps. send the graphs to Naomi.
+
+#### TODO:
+1. create potential energy& total energy graphs based on the thermo file.
+2. send mail to Naomi with the current graphs with the change of F1 parameter.
+
+## #18 - 17.3.19
+planning the next step- going parallel.
+
+#### TODO:
+1. allow reading the force parameters from external file.
+2. check the parallel structs of Lammps.
+3. start using Lammps far-neighbors list for the check-foursets.
+
 
