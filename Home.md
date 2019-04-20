@@ -1,5 +1,5 @@
 ### The project main goal
-enable to run simulation of reaction between EPON molecule to DETDA molecule in Lammps, base on the research of this article by applying this extra potential on foursets of C H O N atoms that meets the conditions.
+enable to run simulation of reaction between EPON molecule to DETDA molecule in Lammps, base on the research of [this article](https://github.com/ofekba/project/blob/master/attaches/Adri_crosslink_paper_2018.pdf) by applying this extra potential on foursets of C H O N atoms that meets the [conditions](https://github.com/ofekba/project/blob/master/attaches/Adri%20crosslink%20paper%20supporting%20information.pdf).
 ([ FOR MORE INFORMARION ](https://github.com/ofekba/project/blob/master/Alpha%20Report.pdf))
 
 The potential:
