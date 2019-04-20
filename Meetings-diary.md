@@ -137,4 +137,19 @@ planning the next step- going parallel.
 2. check the parallel structs of Lammps.
 3. start using Lammps far-neighbors list for the check-foursets.
 
+## #19 - 24.3.19
+return back to the first level to make sure the right result received- the two little molecule become one.
+
+#### TODO:
+1. sending Naomi the new results
+2. add code that create pressure and temperature graphs
+3. download Matlab
+4. running Matlab code that convert dump file into xyz file and run the "molviewer" command to visualize the dump file and draw the results of the simulation
+
+## #19 - 7.4.19
+try to fix the level2 results- the reaction succeed but it's breaking the molecule into 4 pieces instead of one-too much power.
+
+#### TODO:
+1. using material studio to draw the dump file/xyz files with the right initial terms. 
+2. changing the F1 parameter until getting the right results.
 
