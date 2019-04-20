@@ -1,5 +1,5 @@
 # Theoretical info
-The simulation is running for 4000 timesteps size 0.25 feto-sec with Reaxff force field on the following atoms:
+The simulation is running for 5000 timesteps size 0.25 feto-sec with Reaxff force field on the following atoms:
 
 | INDEX | TAG | TYPE | TYPE NUMBER |
 | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ The simulation is running for 4000 timesteps size 0.25 feto-sec with Reaxff forc
 |10|1|2|H|
 |11|1|2|H|
 
-We checked the following condition to apply the extra potential:
+After 1000 timesteps, we checked the following condition to apply the extra potential:
 
 | pair of atoms | min dest | max dest |
 | --- | --- | --- |
@@ -24,19 +24,20 @@ We checked the following condition to apply the extra potential:
 | N-C | 3.0 | 8.0 |
 | C-O | 1.3 | 1.6 |
 
-If those 4 conditions happens, we apply the following potential for 2000 timesteps:
-//photo 
+If those 4 conditions happens, we apply the following potential for 3000 timesteps:
+//photo equals potential
 
 with those parameters:
 
 | pair of atoms | R12 | F1 | F2 |
 | --- | --- | --- | --- |
-| O-C | 1.95 | 25 | 0.5|
-| O-H | 1.1 | 125 | 0.75 |
-| N-C | 1.5 | 150 | 0.75 |
+| O-C | 1.95 | 20 | 0.5|
+| O-H | 1.1 | 100 | 0.75 |
+| N-C | 1.5 | 120 | 0.75 |
+
 
 The results:
-//photo
+//photo of graphs and visualizition
 
 
 
