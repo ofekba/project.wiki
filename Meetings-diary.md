@@ -141,7 +141,7 @@ planning the next step- going parallel.
 return back to the first level to make sure the right result received- the two little molecule become one.
 
 #### TODO:
-1. sending Naomi the new results
+1. sending Naomi new results of successful cross linking process.
 2. add code that create pressure and temperature graphs
 3. download Matlab
 4. running Matlab code that convert dump file into xyz file and run the "molviewer" command to visualize the dump file and draw the results of the simulation
@@ -152,4 +152,31 @@ try to fix the level2 results- the reaction succeed but it's breaking the molecu
 #### TODO:
 1. using material studio to draw the dump file/xyz files with the right initial terms. 
 2. changing the F1 parameter until getting the right results.
+
+## #20 - Phone call from Naomi Rom - 15.4.19
+To figure out why the system blows with low parameters values, I called Naomi to went over the process and the parameters. Then I found a bug-the Coordinates of the atoms who cross the unit cell boundaries in the DUMP files (used for visualization) are different from the coordinates in the LAMMPS simulation, what makes the distance's calculation to be wrong in the visualization. that happens because LAMMPS declare the unit cell as periodic.
+
+#### TODO:
+fix the bug so the coordinates in the dump file match the coordinates in the LAMMPS simulation.
+
+#### THE SOLUTION:
+The boundaries of the unit cell can't be increased because it changes the density of the atoms and thus changes the composition of the molecules incorrectly. so I tried using LAMMPS in files code to made the boundaries as walls and non-periodic to prevent atoms to cross them-but it's a wrong approach for reality process.
+Trying to find in the code the dump's coordinates and use them to calculate the distance-wrong approach.
+Naomi sent me a new XYZ file with no PBC- non-periodic boundaries conditions. I run it and fix the parameters and got a reaction-the cross linking process succeed!
+
+## #21 - 28.4.19
+planning the next step- fix the run-time of the NVT run for bigger XYZ files with more molecules. asking Naomi to write new XYZ files with different rates of molecules (2:4, 4:8, ... , 32:64).
+using OMP (open-MP library) to make the code to support in multi-threading by CPU
+using LAMMPS KOKKOS extension to make the code to support in multi-threading by GPU
+
+#### TODO:
+1. Ask Naomi for new XYZ files with the same arrangement of the atoms between the same molecules.
+2. Run MIN and NVT300 on those file to create restart file for the bond-boost-NVT run. check the propriety of the species file and draw the unit cell with Matlab.
+3. find the right O-C pairs for the reaction from the visualization of the unit cell.
+4. Adjust the code to the new atom's order.
+5. Use OMP and GPU libraries to decrease the run-time.
+
+
+
+ 
 
