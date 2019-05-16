@@ -176,7 +176,14 @@ using LAMMPS KOKKOS extension to make the code to support in multi-threading by 
 4. Adjust the code to the new atom's order.
 5. Use OMP and GPU libraries to decrease the run-time.
 
+## #22 - 5.5.19
+Planed how to make the code support multi threading by OpenMP and GPU. Figure out how to make the code support unit cell with and without PBC.
 
+#### TODO:
+1. Install open-mp package
+2. Figure out how to compile the USER-OMP lammps package and run the pair_reaxc_omp.cpp code.
+3. Re-write the fix_check_fourset code to support OMP run
+4. Re-write the potential code to support multi threading by OpenMP library and omp lammps package.
 
  
 
