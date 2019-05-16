@@ -185,5 +185,12 @@ Planed how to make the code support multi threading by OpenMP and GPU. Figure ou
 3. Re-write the fix_check_fourset code to support OMP run
 4. Re-write the potential code to support multi threading by OpenMP library and omp lammps package.
 
- 
+## #23 - 7.5.19 - meeting with Tamar Raz, Naomi Rom and Yehuda Hassin
+
+Went over the results, found bug with the distance calculation (because of the PBC)
+ Talk over the next step- make the code support multi-threading to improve run times and be able to run the extra potential code on large unit cells with thousands of atoms (range of 64:128 , 32:64 molecules)
+
+#### TODO:
+1. calculate the cross linking rate, try to achieve 80%
+2. Make the code support unit cell with and without PBC correctly to avoid bugs.
 
