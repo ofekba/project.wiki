@@ -186,11 +186,35 @@ Planed how to make the code support multi threading by OpenMP and GPU. Figure ou
 4. Re-write the potential code to support multi threading by OpenMP library and omp lammps package.
 
 ## #23 - 7.5.19 - meeting with Tamar Raz, Naomi Rom and Yehuda Hassin
-
 Went over the results, found bug with the distance calculation (because of the PBC)
  Talk over the next step- make the code support multi-threading to improve run times and be able to run the extra potential code on large unit cells with thousands of atoms (range of 64:128 , 32:64 molecules)
 
 #### TODO:
 1. calculate the cross linking rate, try to achieve 80%
 2. Make the code support unit cell with and without PBC correctly to avoid bugs.
+
+## #24 - 19.5.19
+figure out how to debug the multi-threading code to make sure it is correct by compare runs with different number of threads (compare the calculated distance between each atoms pair in each run). Also figure out how to measure distance between 2 foursets that far from each other to apply the extra potential on both of them at the same time.
+
+#### TODO:
+1. Debug the extra potential code with multi-threading by compare the distances between each atom pair in each run with different number of threads.
+2. fix the level2 run with PBC to make sure we getting at the end of the run successful cross-linking process.
+
+## #25 - 26.5.19
+Found bug with the distance calculation for the extra potential equals- what makes the level2 run with PBC no to succeed. Found bug in the distances graphs of level2 no PBC. run 10,000 time steps of 128:64 run (level3) and get a successful reaction.
+#### TODO:
+1. run 1m timesteps of 128:64 run (level3) and send the results to Naomi for review
+2. fix the bugs in the python code and the distances file to create correct Graphs.
+3. achieve correct cross-linking process in the level2 with PBC file
+4. achieve correct cross-linking process in the level3 2:4 file.
+
+## #26 - 30.5.19 - Mail from Naomi
+The new distance graphs for level2 runs are now correct.
+100K timesteps run of level3 64:128 file looks correct and in the right direction for successful cross-linking process. need to increase the timesteps to make all of the molecules complete the reaction. 
+a smaller unit cell need to be run until all of the molecules complete the cross-linking process (shorter run time then the 64:128 file)
+#### TODO:
+1. run 1M timesteps of 128:64 run (level3) and send the results to Naomi for review.
+2. create python script that using the species.out file to create graphs of number of a species as a function of time for each species so we won't have to manually read the whole long species file to decide if a correct cross linking process happened or not.
+3. calculate the % cross linking
+
 
