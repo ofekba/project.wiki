@@ -24,10 +24,7 @@ After 1000 timesteps, we checked the following condition to apply the extra pote
 | N-C | 3.0 | 8.0 |
 | C-O | 1.3 | 1.6 |
 
-If those 4 conditions happens, we apply the following potential for 3000 timesteps:
-//photo equals potential
-
-with those parameters:
+If those 4 conditions happens, we apply the following potential for 3000 timesteps with those parameters:
 
 | pair of atoms | R12 | F1 | F2 |
 | --- | --- | --- | --- |
@@ -35,9 +32,8 @@ with those parameters:
 | O-H | 1.1 | 100 | 0.75 |
 | N-C | 1.5 | 120 | 0.75 |
 
-
 The results:
-(PDF file)[https://github.com/ofekba/project/blob/master/results/LEVEL1_results.pdf] that describe the run, the parameters and the results include the species.out file and visualization of impotent timesteps during the run.
+[PDF file](https://github.com/ofekba/project/blob/master/results/LEVEL1_results.pdf) that describe the run, the parameters and the results include the species.out file and visualization of impotent timesteps during the run.
 
 
 
