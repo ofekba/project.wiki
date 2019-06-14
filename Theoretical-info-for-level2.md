@@ -1,5 +1,5 @@
 # Theoretical info
-The simulation is running for 12,000 timesteps size 0.25 feto-sec with Reaxff force field on the .dat file that contains epon and DETDA in ratio 2:1 with no PBC.
+The simulation is running for 34,000 timesteps size 0.25 feto-sec with Reaxff force field on the .dat file that contains epon and DETDA in ratio 2:1 with no PBC.
 only C that bonded to **one** O atom and H atoms can be in the fourset to apply the potential on, so the optional O-C pairs are: 103-102, 99-94, 59-60, 116-113.
 
 
