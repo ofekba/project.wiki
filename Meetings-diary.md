@@ -217,4 +217,18 @@ a smaller unit cell need to be run until all of the molecules complete the cross
 2. create python script that using the species.out file to create graphs of number of a species as a function of time for each species so we won't have to manually read the whole long species file to decide if a correct cross linking process happened or not.
 3. calculate the % cross linking
 
+## #27 - 2.6.19 
+working on the DEBUGGING proccess- how to check if the parallel code is working correctly with no problems or bugs, compare to the serial code. add code that read the pattern of the molecules from the extra potential parameters file to check for legal "O-C" pairs (C atom that bonded only to one O atom) and the dists.reax file will follow the distances only between N,O,C and the rest of the atoms.
+
+#### TODO:
+1. figure out why the 1M timesteps of 128:64 run crushes with SEG FAULT.
+2. complete small runs (make all the molecules achieve the correct cross-linking process), summarize the result's graphs and send them to Naomi.
+3. calculate the % cross linking
+4. MOST IMPORTANT- compare the output distanced graphs of the same run between different run style- serial, OMP with 1/2/4/8/12 threads, to check if they look the same with very small error (less then 1%).
+
+## #28 - Mailing about serial run VS omp run.
+can be read [here](https://github.com/ofekba/project/blob/master/attaches/serial_vs_OMP_dists.pdf)
+
+
+
 
