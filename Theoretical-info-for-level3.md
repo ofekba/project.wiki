@@ -6,11 +6,14 @@ The ".dat" file pattern:
 all O-C legal pairs (C atom that bonded to only one O atom) can be tracked with the same tag pattern.
 For example, in Naomi's level3 run XYZ files the pattern is:
 for each run contains 2x epons and x DETDA, 0 <= i <= 2x
+
 | O | C |
+| --- | --- |
 | 22+43i | 18+43i |
 | 8+43i | 16+43i |
 | 23+43i | 21+43i |
 | 15+43i | 19+43i |
+
 and N atoms: 43*2x + 8 + 31j OR 43*2x + 9 + 31j (0 <= j <= x).
 
 To use Naomi's XYZ files for the level3 runs, use the python code ["conv_xyz_to_dat.py"](https://github.com/ofekba/project/blob/master/code/python%20code/conv_xyz_to_dat.py) I wrote.
