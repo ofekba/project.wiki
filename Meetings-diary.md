@@ -81,7 +81,7 @@ Run the simulation dump files on OVITO to check the if the reaction happens, che
 3. figure out which H atom is escape the box of the simulation and why.
 4. calculate the added energy, check if the law of Conservation of Energy exist in the system.
 
-## #12 - 27.1.19 - meeting with Tamar Raz, Naomi Marom and Yehuda Hassin
+## #12 - 27.1.19 - meeting with Tamar Raz, Naomi Rom, Ronnie and Yehuda Hassin
 Meeting with the material engineering student and Naomi Marom. We went over the simulation results with the extra potential and the energy calculations correction. 
 then, we planed the next step: running the simulation with 2 bigger molecules, to find 2 foursets and apply on them the extra potential.
 we also talked about the last step- build a parallel code that can handle with duplication of them to million molecules and run the simulation on them with low run time.
@@ -185,7 +185,7 @@ Planed how to make the code support multi threading by OpenMP and GPU. Figure ou
 3. Re-write the fix_check_fourset code to support OMP run
 4. Re-write the potential code to support multi threading by OpenMP library and omp lammps package.
 
-## #23 - 7.5.19 - meeting with Tamar Raz, Naomi Rom and Yehuda Hassin
+## #23 - 7.5.19 - meeting with Tamar Raz,Ronnie,Naomi Rom and Yehuda Hassin
 Went over the results, found bug with the distance calculation (because of the PBC)
  Talk over the next step- make the code support multi-threading to improve run times and be able to run the extra potential code on large unit cells with thousands of atoms (range of 64:128 , 32:64 molecules)
 
@@ -229,6 +229,16 @@ working on the DEBUGGING proccess- how to check if the parallel code is working 
 ## #28 - Mailing about serial run VS omp run.
 can be read [here](https://github.com/ofekba/project/blob/master/attaches/serial_vs_OMP_dists.pdf)
 
+## #29 - 16.6.19 -Meeting with Tamar Raz, Ronni,Naomi Rom and Yehuda Hassin
+Introduce the project and his principles to the new two software engineering students.
+Went over all the results we received this year and the cross-linking percent calculation.
+decide which Graphs are relevant to the overview for each run and which Graphs need to be added.
+went over good runs that at the end break.
 
+#### TODO:
+1. try to add 1000 timesteps between each potential operation to cool down the system and avoid system blows
+2. edit the species graph to show all of them together and only the 4 first molecules. 
+3. get access to the Hebrew University processors for smaller run time (they have 1000 processors)
+4. find the parameters for small and large run that achieve higher cross linking percent (86%) 
 
 
